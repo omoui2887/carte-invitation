@@ -1,0 +1,32 @@
+{
+  "name": "Mariage Eric & Bénédicte",
+  "short_name": "Eric & Bénédicte",
+  "description": "Site officiel du mariage de BOKO Eric Stéphane et TAPE Ange Bénédicte — 17 décembre 2026, Yamoussoukro.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF9EC",
+  "theme_color": "#1B3D8F",
+  "icons": [
+    {
+      "src": "icone_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

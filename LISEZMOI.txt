@@ -1,0 +1,56 @@
+══════════════════════════════════════════════════════════════════
+  SITE DE MARIAGE — ÉRIC STÉPHANE & ANGE BÉNÉDICTE
+  Jeudi 17 décembre 2026 · Yamoussoukro, Côte d'Ivoire
+══════════════════════════════════════════════════════════════════
+
+ARCHITECTURE (version avec base de données)
+───────────────────────────────────────────
+  • Site public (index.html) → hébergé sur GitHub Pages
+  • Espace organisateurs (admin.html) → même site, connexion requise
+  • Base de données : Supabase (PostgreSQL) — projet « Carte invitation »
+      - table rsvps : toutes les réponses RSVP (multi-appareils)
+      - table wedding_settings : contenu éditable du site
+  • Sécurité :
+      - Row Level Security : les réponses ne sont lisibles/modifiables
+        QUE par le compte organisateur connecté (Supabase Auth)
+      - L'envoi public passe par une fonction RPC sécurisée
+        (public_soumettre_rsvp) avec anti-doublon par numéro de téléphone
+      - La clé « anon » incluse dans le site est publique par conception,
+        elle ne donne accès à aucune donnée (RLS)
+
+ESPACE ORGANISATEURS
+────────────────────
+  Ouvrez admin.html (ou le lien « Espace organisateurs » en bas du site).
+  Connexion par e-mail + mot de passe (compte Supabase Auth).
+  ⚠️ Identifiants remis séparément — conservez-les en lieu sûr.
+  • Consultez les RSVP de TOUS les invités (où qu'ils aient répondu).
+  • Statistiques : confirmations, refus, participants, messages.
+  • Ajoutez / modifiez / supprimez des réponses (ex. par téléphone).
+  • Export CSV (Excel) + sauvegarde JSON.
+  • Modifiez le contenu du site : histoire, programme, lieux, dress code,
+    WhatsApp, moyens de paiement (QR codes Wave) — synchronisé en direct.
+
+MODIFIER LE CONTENU / LES PAIEMENTS
+───────────────────────────────────
+  admin.html → onglet « Contenu du site » → Enregistrer.
+  La page d'accueil récupère automatiquement le contenu à chaque visite.
+
+HÉBERGEMENT (GitHub Pages)
+──────────────────────────
+  Ce dossier est poussé sur github.com/omoui2887/carte-invitation
+  (branche main). GitHub Pages sert le site en HTTPS :
+  https://omoui2887.github.io/carte-invitation/
+  La PWA (installation sur téléphone) fonctionne grâce à ce HTTPS.
+
+PWA — INSTALLATION SUR TÉLÉPHONE
+────────────────────────────────
+  Android/Chrome : menu ⋮ → « Ajouter à l'écran d'accueil » / bannière.
+  iPhone/Safari : bouton Partager → « Sur l'écran d'accueil ».
+  Le site reste consultable hors connexion (service worker).
+
+POUR RETROUVER / MODIFIER LA BASE DE DONNÉES
+────────────────────────────────────────────
+  https://supabase.com/dashboard → projet « Carte invitation ».
+  Les identifiants de connexion au dashboard ont été créés par vos soins.
+
+Bonne célébration ! 💛
