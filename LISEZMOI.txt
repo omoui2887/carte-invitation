@@ -22,11 +22,11 @@ ESPACE ORGANISATEURS
 ────────────────────
   Ouvrez admin.html (ou le lien « Espace organisateurs » en bas du site).
   Connexion par e-mail + mot de passe (compte Supabase Auth).
-  ⚠️ Identifiants remis séparément — conservez-les en lieu sûr.
+  Important : identifiants remis séparément — conservez-les en lieu sûr.
   • Consultez les RSVP de TOUS les invités (où qu'ils aient répondu).
   • Statistiques : confirmations, refus, participants, messages.
   • Ajoutez / modifiez / supprimez des réponses (ex. par téléphone).
-  • Export CSV (Excel) + sauvegarde JSON.
+  • Export Excel (.xlsx) + sauvegarde JSON.
   • Modifiez le contenu du site : histoire, programme, lieux, dress code,
     WhatsApp, moyens de paiement (QR codes Wave) — synchronisé en direct.
 
@@ -53,4 +53,10 @@ POUR RETROUVER / MODIFIER LA BASE DE DONNÉES
   https://supabase.com/dashboard → projet « Carte invitation ».
   Les identifiants de connexion au dashboard ont été créés par vos soins.
 
-Bonne célébration ! 💛
+VOUS AUSSI, UN SITE DE CARTE D'INVITATION ?
+────────────────────────────────────────
+  Ce site a été créé sur mesure. Pour votre propre carte
+  d'invitation digitale (mariage, baptême, anniversaire…),
+  contactez Romain OGOU sur WhatsApp : +225 07 08 32 49 16
+
+Bonne célébration !
