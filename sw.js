@@ -1,5 +1,5 @@
 /* Service worker — Mariage Éric & Bénédicte */
-var CACHE = 'mariage-eb-v1';
+var CACHE = 'mariage-eb-v2';
 var RESSOURCES = [
   './',
   './index.html',
